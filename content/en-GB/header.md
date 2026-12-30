@@ -1,6 +1,6 @@
 ---
 title: Mike Harper
-subtitle: IT Contract Developer
+subtitle: Software Developer
 navigation: 
 - label: Home
   link: /
