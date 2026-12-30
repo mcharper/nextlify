@@ -36,27 +36,6 @@ export default function Home() {
           ))}
         </div>
 
-        <StatusCard
-          description={status.description}
-          status={status}
-        />
-
-        <ProjectCard
-          codeName={showCasedProject.codeName}
-          organisation={showCasedProject.organisation}
-          name={showCasedProject.name}
-          start={showCasedProject.start}
-          end={showCasedProject.end}
-          duration={showCasedProject.duration}
-          contractType={showCasedProject.contractType}
-          based={showCasedProject.based}
-          sector={showCasedProject.sector}
-          stackType={showCasedProject.stackType}
-          renewals={showCasedProject.renewals}
-          skills={showCasedProject.skills}
-          synopsis={showCasedProject.synopsis}
-        />
-
         <div className={"narrative"}>
           <Content />
         </div>
